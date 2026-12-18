@@ -1,7 +1,7 @@
-package MVC.Controller.OtherController;
+package MVC.Controller;
 
-import MVC.Model.OtherModel.AsymmetricCipher;
-import MVC.View.OtherView.ViewAsymmetric;
+import MVC.Model.AsymmetricCipher;
+import MVC.View.ViewAsymmetric;
 
 import javax.swing.*;
 import java.awt.*;

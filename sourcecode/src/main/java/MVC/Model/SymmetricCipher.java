@@ -1,4 +1,4 @@
-package MVC.Model.OtherModel;
+package MVC.Model;
 
 import javax.crypto.*;
 import javax.crypto.spec.IvParameterSpec;

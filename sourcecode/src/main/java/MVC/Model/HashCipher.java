@@ -1,4 +1,4 @@
-package MVC.Model.OtherModel;
+package MVC.Model;
 
 import java.io.*;
 import java.math.BigInteger;

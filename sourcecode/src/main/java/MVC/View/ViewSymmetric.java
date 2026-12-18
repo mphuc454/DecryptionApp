@@ -1,4 +1,4 @@
-package MVC.View.OtherView;
+package MVC.View;
 
 import javax.swing.*;
 import java.awt.*;

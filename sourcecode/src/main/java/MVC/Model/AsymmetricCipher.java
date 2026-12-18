@@ -1,12 +1,9 @@
-package MVC.Model.OtherModel;
+package MVC.Model;
 
 import javax.crypto.*;
 import java.io.*;
 import java.nio.charset.StandardCharsets;
 import java.security.*;
-import java.security.spec.InvalidKeySpecException;
-import java.security.spec.PKCS8EncodedKeySpec;
-import java.security.spec.X509EncodedKeySpec;
 import java.util.Base64;
 
 public class AsymmetricCipher {

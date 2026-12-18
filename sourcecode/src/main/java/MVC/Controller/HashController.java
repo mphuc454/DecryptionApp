@@ -1,7 +1,7 @@
-package MVC.Controller.OtherController;
+package MVC.Controller;
 
-import MVC.Model.OtherModel.HashCipher;
-import MVC.View.OtherView.ViewHash;
+import MVC.Model.HashCipher;
+import MVC.View.ViewHash;
 
 import javax.swing.*;
 import java.awt.*;
@@ -11,8 +11,6 @@ import java.io.BufferedWriter;
 import java.io.File;
 import java.io.FileWriter;
 import java.io.IOException;
-import java.security.NoSuchAlgorithmException;
-import java.util.Base64;
 
 public class HashController {
     private HashCipher hashCipher;

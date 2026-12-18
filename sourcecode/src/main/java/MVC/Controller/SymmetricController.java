@@ -1,7 +1,7 @@
-package MVC.Controller.OtherController;
+package MVC.Controller;
 
-import MVC.Model.OtherModel.SymmetricCipher;
-import MVC.View.OtherView.ViewSymmetric;
+import MVC.Model.SymmetricCipher;
+import MVC.View.ViewSymmetric;
 
 import javax.crypto.SecretKey;
 import javax.crypto.spec.SecretKeySpec;
