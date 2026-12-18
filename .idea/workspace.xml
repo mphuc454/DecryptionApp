@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="6df95087-1524-477a-925b-3620fbd059b5" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/.idea/JavaEncryptionApp.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/compiler.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/encodings.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/jarRepositories.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/sourcecode/target/classes/MVC/View/Display$1.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/sourcecode/target/classes/MVC/View/MainView$1.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/sourcecode/target/classes/MVC/View/MainView$2.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/sourcecode/target/classes/MVC/View/MainView$3.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/sourcecode/target/classes/MVC/View/MainView$4.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/sourcecode/target/classes/MVC/View/MainView$5.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/sourcecode/target/classes/MVC/View/MainView$6.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/sourcecode/target/classes/MVC/View/MainView$7.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/sourcecode/target/classes/MVC/View/MainView$8.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/sourcecode/target/classes/MVC/View/MainView$9.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/sourcecode/target/classes/MVC/View/MainView.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/sourcecode/target/images.ico" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/sourcecode/target/installer/SecurityApp-1.0.exe" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/sourcecode/target/lib/bcprov-jdk18on-1.84.jar" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/sourcecode/target/maven-archiver/pom.properties" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/sourcecode/target/maven-status/maven-compiler-plugin/compile/default-compile/createdFiles.lst" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/sourcecode/target/maven-status/maven-compiler-plugin/compile/default-compile/inputFiles.lst" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/sourcecode/target/untitled-1.0.jar" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="EmbeddingIndexingInfo">
+    <option name="cachedIndexableFilesCount" value="50" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="McpProjectServerCommands">
+    <commands />
+    <urls />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;customColor&quot;: &quot;&quot;,
+  &quot;associatedIndex&quot;: 6
+}</component>
+  <component name="ProjectId" id="3DoKOcK6nnvLYbn3w8KhOBU8VRu" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Application.Display.executor": "Run",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.MCP Project settings loaded": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "SHARE_PROJECT_CONFIGURATION_FILES": "true",
+    "com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1": "true",
+    "git-widget-placeholder": "Merging phuc",
+    "junie.onboarding.icon.badge.shown": "true",
+    "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "D:/MyFolder/MySkills/ProgrammingLanguage/JavaProject/JavaEncryptionApp",
+    "settings.editor.selected.configurable": "preferences.lookFeel",
+    "to.speed.mode.migration.done": "true",
+    "vue.rearranger.settings.migration": "true"
+  }
+}]]></component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-30f59d01ecdd-2fc7cc6b9a17-intellij.indexing.shared.core-IU-253.33813.136" />
+        <option value="bundled-js-predefined-d6986cc7102b-9b0f141eb926-JavaScript-IU-253.33813.136" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="6df95087-1524-477a-925b-3620fbd059b5" name="Changes" comment="" />
+      <created>1778942951357</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1778942951357</updated>
+      <workItem from="1778942952520" duration="51000" />
+      <workItem from="1778949902261" duration="17000" />
+      <workItem from="1797585211473" duration="109000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+</project>
