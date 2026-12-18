@@ -33,7 +33,7 @@
             <manifest>
               <addClasspath>true</addClasspath>
               <classpathPrefix>lib/</classpathPrefix>
-              <mainClass>MVC.View.Display</mainClass>
+              <mainClass>MVC.Display</mainClass>
             </manifest>
           </archive>
         </configuration>
